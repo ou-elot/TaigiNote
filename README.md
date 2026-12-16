@@ -69,4 +69,3 @@ The project successfully produced Taiwanese Hokkien ASR models for Hokkien trans
 See `RUNBOOK.md` for commands used to build manifests, fine-tune models, and run evaluation.
 
 ## Future Work
-
