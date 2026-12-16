@@ -1,0 +1,8 @@
+accelerate
+datasets[audio]
+evaluate
+jiwer
+librosa
+soundfile
+torch
+transformers
