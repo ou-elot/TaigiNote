@@ -17,21 +17,18 @@ RUNBOOK.md    Reproducibility commands
 
 ## Dataset
 
-The fine-tuning dataset is stored in `dataset/`. It contains paired Taiwanese Hokkien audio files and transcript metadata.
+The fine-tuning dataset consists of paired Taiwanese Hokkien audio recordings and transcript metadata stored in dataset/. Each manifest row links an audio file to its transcript and records associated metadata, including speaker information, duration, and assigned data split. The transcript fields provide both Hanlo and Tâi-lô forms, allowing the model’s output to be compared in either writing system; these are alternate written representations, not translations. 
 
-The manifest files are stored in `manifests/`:
+| Hanlo | Tâi-lô | Mandarin | English |
+|---|---|---|---|
+| 我欲食飯。 | Guá beh chia̍h pn̄g. | 我想食飯。 | I want to eat. |
+| 你食飽未？ | Lí chia̍h-pá--buē? | 你食飽了嗎？ | Have you eaten? |
+| 我欲去看醫生。 | Guá beh khì khuànn i-sing. | 我要去看醫生。 | I want to go see a doctor. |
+| 今仔日真熱。 | Kin-á-ji̍t tsin jua̍h. | 今天真熱。 | It’s very hot today. |
 
-```text
-manifest_train.csv
-manifest_dev.csv
-manifest_test.csv
-manifest_all.csv
-```
+Table 1. Examples of Hanlo and Tailo for visualization. 
 
-The manifests include audio paths, speaker information, duration, split assignment, and transcript fields including Hanlo and Tailo forms.
-
-We also inspected Mozilla Common Voice `nan-tw` v28.0 as a possible additional dataset. It was not used for fine-tuning because its labels are Taiwanese Hokkien Han-character text with reference romanization, not Mandarin translations. Inspection notes and split TSVs are preserved in `results/common_voice_inspection/`.
-
+The manifests/ directory contains separate training, development, and test CSVs, as well as manifest_all.csv, which lists the complete dataset. Keeping the split assignments in the manifests makes it possible to reproduce which examples were used for fine-tuning, development, and final evaluation.
 ## Methods
 
 We fine-tuned Whisper-small for Taiwanese Hokkien ASR using frozen early layers and trained output heads for different transcript targets.
