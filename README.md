@@ -48,11 +48,11 @@ The Mandarin-output experiments were limited by the lack of paired Hokkien-audio
 
 ## Results
 
-Final result files are stored in `results/`. The main metrics are:
-
 The following slide illustrates character-level edits for CER; it is an example, not a model result.
 
 ![Illustrative character error rate alignment, not a model result.](docs/assets/presentation/cer-example.png)
+
+Final result files are stored in `results/`. The main metrics are:
 
 | Experiment | Result file | Mean normalized error |
 |---|---|---:|
