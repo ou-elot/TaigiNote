@@ -54,7 +54,7 @@ Final result files are stored in `results/`. The main metrics are:
 
 Table 2. Outputs
 
-The strongest result was Tailo transcription, with a normalized CER of 10.70 on the development set. Hanlo transcription was usable but less accurate. Mandarin transcription remained unreliable because the available public data did not provide aligned Mandarin targets.
+The strongest result was Tailo transcription, with a normalized CER of 10.70 on the development set. Hanlo transcription was usable but less accurate. Mandarin transcription remained unreliable because the available public data did not provide aligned Mandarin targets. With enough time, a large enough dataset could be synthetically produced, but production of such was not feasible given the timeline of this project. 
 
 ## Conclusion
 
