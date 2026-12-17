@@ -21,8 +21,8 @@ The fine-tuning dataset consists of paired Taiwanese Hokkien audio recordings an
 
 | Hanlo | Tâi-lô | Mandarin | English |
 |---|---|---|---|
-| 我欲食飯。 | Guá beh chia̍h pn̄g. | 我想食飯。 | I want to eat. |
-| 你食飽未？ | Lí chia̍h-pá--buē? | 你食飽了嗎？ | Have you eaten? |
+| 我欲食飯。 | Guá beh chia̍h pn̄g. | 我想吃飯。 | I want to eat. |
+| 你食飽未？ | Lí chia̍h-pá--buē? | 你吃了嗎？ | Have you eaten? |
 | 我欲去看醫生。 | Guá beh khì khuànn i-sing. | 我要去看醫生。 | I want to go see a doctor. |
 | 今仔日真熱。 | Kin-á-ji̍t tsin jua̍h. | 今天真熱。 | It’s very hot today. |
 
