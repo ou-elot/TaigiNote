@@ -1,11 +1,5 @@
 # CDD203 Hokkien ASR Fine-Tuning Runbook
 
-Project root:
-
-```text
-C:\Users\noras\Documents\cdd203_final
-```
-
 ## Kept Structure
 
 - `dataset/`: original paired Hokkien audio/transcript dataset used for fine-tuning.
@@ -18,9 +12,9 @@ C:\Users\noras\Documents\cdd203_final
 ## Build Manifests
 
 ```powershell
-python C:\Users\noras\Documents\cdd203_final\scripts\build_manifest.py `
-  --dataset-root C:\Users\noras\Documents\cdd203_final\dataset `
-  --out-dir C:\Users\noras\Documents\cdd203_final\manifests
+python scripts/build_manifest.py `
+  --dataset-root dataset `
+  --out-dir manifests
 ```
 
 ## GPU Setup
