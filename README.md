@@ -37,8 +37,7 @@ The main experiments were:
 
 1. Hokkien audio to Hanlo transcription.
 2. Hokkien audio to Tailo-number transcription.
-3. Two-stage Mandarin output: Hokkien ASR followed by LLM-based Hokkien-to-Mandarin translation.
-4. Manual evaluation on 25 short medical-domain clips.
+3. Hanlo and Tailo transcript translation to Mandarin. 
 
 The Mandarin-output experiments were limited by the lack of paired Hokkien-audio-to-Mandarin training labels.
 
@@ -52,8 +51,8 @@ Final result files are stored in `results/`. The main metrics are:
 | Tailo ASR | `results/tailo/dev_predictions_tailo_number_1000.csv` | 10.70 CER |
 | Hanlo ASR + Mandarin translation | `results/mandarin/dev_mandarin_eval_hanlo_1000_nothink.csv` | 39.56 Mandarin CER |
 | Tailo ASR + Mandarin translation | `results/mandarin/dev_mandarin_eval_tailo_number_1000_nothink.csv` | 81.41 Mandarin CER |
-| Manual 25 medical clips, Hanlo ASR | `results/manual_test25/manual_test25_hanlo_predictions.csv` | 85.78 CER |
-| Manual 25 medical clips, Mandarin output | `results/manual_test25/manual_test25_mandarin_outputs.csv` | 96.07 Mandarin CER |
+
+Table 2. Outputs
 
 The strongest result was Tailo transcription, with a normalized CER of 10.70 on the development set. Hanlo transcription was usable but less accurate. Mandarin transcription remained unreliable because the available public data did not provide aligned Mandarin targets.
 
