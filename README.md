@@ -2,7 +2,7 @@
 
 ## Background
 
-TODO: Add project background.
+After a break in World War 2, the 22-year Chinese Civil War ended with Chinese Communist Party taking control of China from the Nationalist Kuomintang (KMT) government of the Republic of China, forcing the KMT to move to the island of Taiwan in 1949. After settling in Taiwan, the KMT government enforced 38 years of martial law — a period known as the White Terror — as an emergency measure to suppress communism and maintain wartime mobilization against the CCP. During the White Terror, the KMT created a strict Mandarin movement that pushed local languages like Taiwanese Hokkien (aka Taigi) out of schools, governmnet, and media. This creates a generational gap in fluency of Hokkien. Recent Taiwan censuses shows that majority of the older population use Hokkien as their primary language, while Hokkien use drastically drops among Millennial, Generation Z, and Generation Alpha Taiwanese. 
 
 ## Project Structure
 
